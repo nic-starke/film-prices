@@ -9,7 +9,23 @@
 
 /* CSS Variables */
 :root {
-  /* Colors */
+  /* Colors - from archive */
+  --bg-app: #ffffff;
+  --bg-panel: #f8f8f8;
+  --bg-surface: #ffffff;
+  --text-main: #18181b;
+  --text-muted: #71717a;
+  --text-faint: #d4d4d8;
+  --border-color: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --accent-primary: #ea580c;
+  --accent-hover: #c2410c;
+  --accent-text: #ffffff;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  
+  /* Legacy compatibility */
   --color-primary: #646cff;
   --color-primary-hover: #535bf2;
   --color-bg: #ffffff;
@@ -28,6 +44,8 @@
   /* Typography */
   --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
     Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  --font-ui: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-data: 'SF Mono', 'Monaco', 'Cascadia Code', 'Roboto Mono', monospace;
   --font-size-sm: 0.875rem;
   --font-size-base: 1rem;
   --font-size-lg: 1.25rem;
@@ -44,13 +62,38 @@
 }
 
 /* Dark Mode */
+[data-theme='dark'] {
+  --bg-app: #161618;
+  --bg-panel: #1c1c1f;
+  --bg-surface: #161618;
+  --text-main: #e4e4e7;
+  --text-muted: #71717a;
+  --text-faint: #3f3f46;
+  --border-color: #27272a;
+  --border-strong: #3f3f46;
+  --accent-primary: #f97316;
+  --accent-hover: #fb923c;
+  
+  /* Legacy compatibility */
+  --color-bg: #161618;
+  --color-surface: #161618;
+  --color-text: #e4e4e7;
+  --color-text-muted: #71717a;
+  --color-border: #27272a;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: #242424;
-    --color-surface: #1a1a1a;
-    --color-text: rgba(255, 255, 255, 0.87);
-    --color-text-muted: rgba(255, 255, 255, 0.6);
-    --color-border: #3a3a3a;
+    --bg-app: #161618;
+    --bg-panel: #1c1c1f;
+    --bg-surface: #161618;
+    --text-main: #e4e4e7;
+    --text-muted: #71717a;
+    --border-color: #27272a;
+    --color-bg: #161618;
+    --color-surface: #161618;
+    --color-text: #e4e4e7;
+    --color-text-muted: #71717a;
   }
 }
 
